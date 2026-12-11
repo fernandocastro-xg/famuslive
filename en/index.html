@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famus · TikTok LIVE Agency</title>
+<meta name="description" content="Famus is a TikTok LIVE agency for creators in Brazil and Europe: keep 100% of your diamonds, Famus Academy, weekly battles and a real team by your side.">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://famuslive.com/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://famuslive.com/">
+<link rel="alternate" hreflang="en" href="https://famuslive.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://famuslive.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://famuslive.com/en/">
+<meta property="og:title" content="Famus · TikTok LIVE Agency">
+<meta property="og:description" content="Keep 100% of your diamonds. Famus Academy, weekly battles and a real team by your side.">
+<meta property="og:image" content="https://famuslive.com/assets/og.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070c;--ink:#fff;--mute:#9a9bb3;--cyan:#25f4ee;--pink:#fe2c55;--card:#11111a;--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.blob{position:fixed;width:620px;height:620px;border-radius:50%;filter:blur(130px);opacity:.33;z-index:-1;animation:float 16s ease-in-out infinite alternate}
+.b1{background:var(--pink);top:-200px;left:-160px}.b2{background:var(--cyan);bottom:-260px;right:-180px;animation-delay:-8s}
+@keyframes float{to{transform:translate(120px,80px) scale(1.15)}}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(7,7,12,.6);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{width:112px;color:#fff;display:block}.logo svg{width:100%;height:auto;display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:15px;background:#fff;color:#000;position:relative;transition:transform .2s}
+.btn:before{content:"";position:absolute;inset:0;border-radius:14px;transform:translate(4px,4px);background:var(--pink);z-index:-1;transition:transform .2s}
+.btn:after{content:"";position:absolute;inset:0;border-radius:14px;transform:translate(-4px,-4px);background:var(--cyan);z-index:-2;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:hover:before{transform:translate(6px,6px)}.btn:hover:after{transform:translate(-6px,-6px)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:90px 0 70px}
+.live{display:inline-flex;align-items:center;gap:8px;background:var(--pink);font-weight:700;font-size:13px;padding:6px 12px;border-radius:8px;letter-spacing:.06em}
+.live i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+h1{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(44px,6.6vw,92px);line-height:.98;letter-spacing:-.03em;margin:26px 0}
+.grad{background:linear-gradient(90deg,var(--cyan),#fff 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--mute);font-size:19px;max-width:520px;margin-bottom:38px}
+.phone{position:relative;aspect-ratio:9/17;border-radius:44px;overflow:hidden;border:8px solid #1b1b26;box-shadow:0 40px 120px rgba(254,44,85,.25),0 0 0 1px var(--line);transform:rotate(3deg)}
+.phone img{width:100%;height:100%;object-fit:cover}
+.ui{position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(rgba(0,0,0,.35),transparent 25%,transparent 55%,rgba(0,0,0,.65))}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
+.viewers{background:rgba(0,0,0,.45);padding:5px 10px;border-radius:20px}
+.chat p{font-size:13px;background:rgba(0,0,0,.4);padding:6px 10px;border-radius:12px;margin-top:6px;width:fit-content;animation:in .6s both}
+.chat p:nth-child(2){animation-delay:.8s}.chat p:nth-child(3){animation-delay:1.6s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.gift{position:absolute;right:16px;bottom:120px;font-size:30px;animation:up 3s ease-in infinite}
+.gift:nth-of-type(2){right:40px;animation-delay:1s}.gift:nth-of-type(3){right:22px;animation-delay:2s}
+@keyframes up{0%{opacity:0;transform:translateY(0) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translateY(-260px) scale(1.2)}}
+.ticker{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:rgba(255,255,255,.02)}
+.track{display:flex;gap:56px;width:max-content;animation:scroll 28s linear infinite;font-family:Unbounded,sans-serif;font-weight:500;font-size:22px;white-space:nowrap}
+.track span:nth-child(odd){color:var(--cyan)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:120px 0}
+.kicker{color:var(--cyan);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h2{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,60px);line-height:1.02;letter-spacing:-.02em;margin:14px 0 56px;max-width:17ch}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.tile:hover{transform:translateY(-4px);border-color:rgba(37,244,238,.4)}
+.tile.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;background:linear-gradient(160deg,#1c0b14,#0b1b1e)}
+.tile.wide{grid-column:span 2}
+.tile .ic{font-size:30px;margin-bottom:22px;display:block}
+.tile h3{font-size:22px;font-weight:700;margin-bottom:8px;line-height:1.2}
+.tile.big h3{font-family:Unbounded,sans-serif;font-size:40px;line-height:1.05}
+.tile p{color:var(--mute);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{border-top:2px solid var(--line);padding-top:26px;position:relative}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Unbounded,sans-serif;font-weight:800;font-size:48px;display:block;margin-bottom:18px;background:linear-gradient(var(--cyan),var(--pink));-webkit-background-clip:text;color:transparent}
+.step h3{font-size:20px;margin-bottom:6px}.step p{color:var(--mute);font-size:15.5px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.q h3{font-size:19px;margin-bottom:8px}.q p{color:var(--mute);font-size:15.5px}
+.final{margin:40px 0 100px;border-radius:36px;padding:100px 40px;text-align:center;background:radial-gradient(circle at 20% 20%,rgba(254,44,85,.5),transparent 50%),radial-gradient(circle at 80% 80%,rgba(37,244,238,.4),transparent 50%),#0f0f18;border:1px solid var(--line)}
+.final h2{margin:0 auto 34px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.phone{max-width:320px;margin:0 auto}.bento,.steps{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2}.faq{grid-template-columns:1fr}}
+@media(max-width:560px){.bento,.steps{grid-template-columns:1fr}.tile.big,.tile.wide{grid-column:auto}}
+.tile.acad{background:radial-gradient(circle at 80% 10%,rgba(37,244,238,.25),transparent 55%),linear-gradient(160deg,#1c0b14,#0b1b1e)}
+.soon{display:inline-block;vertical-align:middle;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#000;background:var(--cyan);border-radius:6px;padding:3px 8px;margin-left:6px}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lvl{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;position:relative;overflow:hidden}
+.lvl:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--line)}
+.lvl.mid:before{background:linear-gradient(90deg,var(--cyan),#fff)}
+.lvl.peak{border-color:rgba(254,44,85,.5);box-shadow:0 30px 80px rgba(254,44,85,.18)}
+.lvl.peak:before{background:linear-gradient(90deg,var(--cyan),var(--pink))}
+.lv{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.lvl h3{font-family:Unbounded,sans-serif;font-weight:800;font-size:34px;margin:10px 0 4px}
+.lvl.peak h3{background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;color:transparent}
+.lvl .who{color:var(--mute);margin-bottom:20px}
+.lvl ul{list-style:none}.lvl li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}
+.note{color:var(--mute);font-size:14px;margin-top:18px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.chips div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-weight:600;display:flex;gap:12px;align-items:center;transition:border-color .2s}
+.chips div:hover{border-color:rgba(37,244,238,.4)}
+@media(max-width:900px){.levels,.chips{grid-template-columns:1fr}}
+.tile.photo{padding:0;display:flex;flex-direction:column;justify-content:flex-end;min-height:330px;background:#000}
+.tile.photo.big{min-height:680px}
+.tile.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(1.05)}
+.tile.photo:hover .bg{transform:scale(1.06)}
+.tile.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,8,0) 30%,rgba(5,5,8,.55) 60%,rgba(5,5,8,.94) 100%);pointer-events:none}
+.tile.photo.wide:after{background:linear-gradient(90deg,rgba(5,5,8,.95) 0%,rgba(5,5,8,.7) 40%,rgba(5,5,8,0) 75%)}
+.tile.photo.wide{justify-content:center}
+.tile.photo.wide .tx{max-width:52%}
+.tile.photo .tx{position:relative;z-index:1;padding:30px 32px}
+.tile.photo p{color:#c9cbd1}
+.tile.photo.big{min-height:820px}
+.tile.photo.big .bg{object-position:50% 30%}
+.tile.photo .bg[src*="noite"]{object-position:50% 0%;height:78%}
+.tile.photo .bg[src*="raiox"]{object-position:50% 20%;height:78%}
+.tile.photo .bg[src*="time"]{object-position:70% 40%}
+.tile.photo:not(.wide):not(.big):after{background:linear-gradient(180deg,rgba(5,5,8,0) 45%,rgba(5,5,8,.9) 68%,rgba(5,5,8,1) 100%)}
+@media(max-width:900px){.tile.photo.big{min-height:460px}.tile.photo.wide .tx{max-width:none}.tile.photo.wide:after{background:linear-gradient(180deg,rgba(5,5,8,0) 30%,rgba(5,5,8,.94) 100%)}.tile.photo.wide{justify-content:flex-end}}
+.hr{display:flex;align-items:center;gap:14px}
+.lang{display:inline-flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04)}
+.lang a{font-size:12.5px;font-weight:700;letter-spacing:.06em;padding:7px 12px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+.lang a:hover{color:#fff}
+.lang a[aria-current]{background:linear-gradient(90deg,var(--cyan),var(--pink));color:#000}
+@media(max-width:520px){header .btn{padding:11px 14px;font-size:13.5px}.hr{gap:8px}.lang a{padding:6px 9px}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<header><div class="wrap"><a href="#" class="logo" data-logo aria-label="Famus"></a><div class="hr"><nav class="lang" aria-label="Language"><a href="/" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/en/" hreflang="en" lang="en" aria-current="page">EN</a></nav><a class="btn" href="mailto:contato@famuslive.com?subject=I%20want%20to%20join%20Famus">Join us</a></div></div></header>
+
+<div class="wrap hero">
+<div>
+<span class="live"><i></i>LIVE · BRAZIL &amp; EUROPE</span>
+<h1>Let’s make you <span class="grad">famus.</span></h1>
+<p class="lede">The TikTok LIVE agency that plays on your team: strategy, battles, brands and TikTok Shop. No fees. Your diamonds stay 100% yours.</p>
+<a class="btn" href="mailto:contato@famuslive.com?subject=I%20want%20to%20join%20Famus">Join Famus →</a>
+</div>
+<div class="phone reveal"><img src="../assets/hero-2.jpg" alt=""><div class="ui"><div class="top"><span class="live"><i></i>LIVE</span><span class="viewers">👀 live now</span></div><div class="chat"><p><b>ana_</b> love this live!! 🔥</p><p><b>leo.pt</b> sent you a rose 🌹</p><p><b>bia</b> battle time? 👊</p></div></div><span class="gift">💎</span><span class="gift">🌹</span><span class="gift">🦁</span></div>
+</div>
+
+<div class="ticker"><div class="track"><span>No fees</span><span>100% of your diamonds</span><span>Famus Academy</span><span>Famus Night</span><span>Brands</span><span>TikTok Shop</span><span>Leave anytime</span><span>No fees</span><span>100% of your diamonds</span><span>Famus Academy</span><span>Famus Night</span><span>Brands</span><span>TikTok Shop</span><span>Leave anytime</span></div></div>
+
+<section><div class="wrap">
+<span class="kicker">Only at Famus</span>
+<h2 class="reveal">Not just an agency. A whole team playing with you.</h2>
+<div class="bento reveal">
+<div class="tile big photo"><img class="bg" src="../assets/feat-academy.jpg" alt="Famus Academy workshop"><div class="tx"><h3>Famus Academy</h3><p>Monthly workshops: public speaking, hosting your live, style, set design, battles and creator finances.</p></div></div>
+<div class="tile wide photo"><img class="bg" src="../assets/feat-time.jpg" alt="Famus creators together"><div class="tx"><h3>A real team</h3><p>Group calls every two weeks, niche groups, a mentor buddy when you join and collabs with other Famus creators.</p></div></div>
+<div class="tile photo"><img class="bg" src="../assets/feat-noite.jpg" alt="Creator in a live battle"><div class="tx"><h3>Famus Night</h3><p>Every week the whole house goes live together: scheduled battles and a monthly tournament.</p></div></div>
+<div class="tile photo"><img class="bg" src="../assets/feat-raiox.jpg" alt="AI live analysis"><div class="tx"><h3>Live X-Ray <span class="soon">coming soon</span></h3><p>AI shows where your audience grew, dropped and gifted the most.</p></div></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<span class="kicker">Your journey</span>
+<h2 class="reveal">Start as a Rising Star. Become a Superstar.</h2>
+<div class="levels reveal">
+<div class="lvl"><span class="lv">Level 1</span><h3>Rising Star</h3><p class="who">Just joined</p><ul><li>Profile review and growth plan</li><li>Weekly report</li><li>House battles and Famus Night</li><li>Academy and community</li></ul></div>
+<div class="lvl mid"><span class="lv">Level 2</span><h3>Star</h3><p class="who">Steady routine, growing fast</p><ul><li>Live X-Ray and clips</li><li>Tournaments and cross-agency battles</li><li>Media kit and sponsored posts</li><li>Mentor to new creators</li></ul></div>
+<div class="lvl peak"><span class="lv">Level 3</span><h3>Superstar</h3><p class="who">The biggest names in the house</p><ul><li>Monthly one-on-one mentoring</li><li>Priority for brand campaigns</li><li>Featured on our social media</li><li>In-person meetup, on us</li></ul></div>
+</div>
+<p class="note">Star and Superstar levels open up during 2027.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<span class="kicker">And more</span>
+<h2 class="reveal">Everything you get.</h2>
+<div class="chips reveal">
+<div><b>💎</b>100% of your diamonds, no fees</div>
+<div><b>📈</b>Growth plan and weekly report</div>
+<div><b>🤝</b>Brands, sponsorships and TikTok Shop</div>
+<div><b>🛟</b>Support while you’re live</div>
+<div><b>🛡️</b>Help with account restrictions</div>
+<div><b>🎨</b>AI-made profile and live artwork</div>
+<div><b>📣</b>Featured on Famus social media</div>
+<div><b>🌿</b>A sustainable routine</div>
+<div><b>🕊️</b>No lock-in: 15 days’ notice</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<span class="kicker">How it works</span>
+<h2 class="reveal">Four steps to your best live yet.</h2>
+<div class="steps reveal">
+<div class="step"><h3>Apply</h3><p>Send us your @. We reply within 48 hours.</p></div>
+<div class="step"><h3>Quick chat</h3><p>15 minutes to get to know you and your routine.</p></div>
+<div class="step"><h3>Plan</h3><p>Goals, schedule and formats made for you.</p></div>
+<div class="step"><h3>Go live</h3><p>The team by your side, every week.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<span class="kicker">FAQ</span>
+<h2 class="reveal">No fine print.</h2>
+<div class="faq reveal">
+<div class="q"><h3>Do I pay anything?</h3><p>No. Famus is paid by TikTok.</p></div>
+<div class="q"><h3>Do you take my diamonds?</h3><p>No. They stay 100% yours.</p></div>
+<div class="q"><h3>Can I leave anytime?</h3><p>Yes, no penalty. Just give 15 days’ notice.</p></div>
+<div class="q"><h3>Who can join?</h3><p>Creators aged 18+ in Brazil and Europe.</p></div>
+</div>
+<div class="final reveal"><h2>Your next live could be the one that changes everything.</h2><a class="btn" href="mailto:contato@famuslive.com?subject=I%20want%20to%20join%20Famus">Join Famus →</a></div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Famus · a brand of XGROWTH, Lda · Porto, Portugal</span><span>contato@famuslive.com · @famuslive</span></div></footer>
+<script src="../assets/logo.js"></script>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body>
+</html>

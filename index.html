@@ -8,6 +8,9 @@
 <meta name="theme-color" content="#07070c">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://famuslive.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://famuslive.com/">
+<link rel="alternate" hreflang="en" href="https://famuslive.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://famuslive.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://famuslive.com/">
 <meta property="og:title" content="Famus · Agência de TikTok LIVE">
@@ -118,11 +121,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .tile.photo .bg[src*="time"]{object-position:70% 40%}
 .tile.photo:not(.wide):not(.big):after{background:linear-gradient(180deg,rgba(5,5,8,0) 45%,rgba(5,5,8,.9) 68%,rgba(5,5,8,1) 100%)}
 @media(max-width:900px){.tile.photo.big{min-height:460px}.tile.photo.wide .tx{max-width:none}.tile.photo.wide:after{background:linear-gradient(180deg,rgba(5,5,8,0) 30%,rgba(5,5,8,.94) 100%)}.tile.photo.wide{justify-content:flex-end}}
+.hr{display:flex;align-items:center;gap:14px}
+.lang{display:inline-flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04)}
+.lang a{font-size:12.5px;font-weight:700;letter-spacing:.06em;padding:7px 12px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+.lang a:hover{color:#fff}
+.lang a[aria-current]{background:linear-gradient(90deg,var(--cyan),var(--pink));color:#000}
+@media(max-width:520px){header .btn{padding:11px 14px;font-size:13.5px}.hr{gap:8px}.lang a{padding:6px 9px}}
 </style>
 </head>
 <body>
 <div class="blob b1"></div><div class="blob b2"></div>
-<header><div class="wrap"><a href="#" class="logo" data-logo aria-label="Famus"></a><a class="btn" href="mailto:contato@famuslive.com?subject=Quero%20entrar%20na%20Famus">Quero entrar</a></div></header>
+<header><div class="wrap"><a href="#" class="logo" data-logo aria-label="Famus"></a><div class="hr"><nav class="lang" aria-label="Idioma"><a href="/" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><a href="/en/" hreflang="en" lang="en">EN</a></nav><a class="btn" href="mailto:contato@famuslive.com?subject=Quero%20entrar%20na%20Famus">Quero entrar</a></div></div></header>
 
 <div class="wrap hero">
 <div>
