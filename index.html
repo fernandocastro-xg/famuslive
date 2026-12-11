@@ -127,11 +127,60 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 .lang a:hover{color:#fff}
 .lang a[aria-current]{background:linear-gradient(90deg,var(--cyan),var(--pink));color:#000}
 @media(max-width:520px){header .btn{padding:11px 14px;font-size:13.5px}.hr{gap:8px}.lang a{padding:6px 9px}}
+
+/* header menu */
+.menu{display:flex;gap:6px;position:absolute;left:50%;transform:translateX(-50%)}
+header .wrap{position:relative}
+.menu a{font-size:14.5px;font-weight:600;color:var(--mute);padding:8px 14px;border-radius:999px;transition:color .2s,background .2s}
+.menu a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.menu a.on{color:#fff;background:linear-gradient(#11111a,#11111a) padding-box,linear-gradient(90deg,var(--cyan),var(--pink)) border-box;border:1px solid transparent}
+@media(max-width:1060px){.menu{display:none}}
+section[id]{scroll-margin-top:90px}
+/* journey */
+.journey{position:relative;margin-top:70px}
+.levels2{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.jtrack{position:absolute;top:0;left:0;width:0;height:3px;border-radius:3px;background:rgba(255,255,255,.1);z-index:2;transform:translateY(-1px)}
+.jtrack .fill{position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));box-shadow:0 0 18px rgba(37,244,238,.5);transition:width 1.8s cubic-bezier(.2,.7,.2,1) .3s}
+.journey.in .jtrack .fill{width:100%}
+.lv2{position:relative;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:74px 32px 30px;display:flex;flex-direction:column;top:0;transition:top .35s,border-color .35s}
+.lv2:hover{top:-6px;border-color:rgba(37,244,238,.35)}
+.lv2 .badge{z-index:3;position:absolute;top:-58px;left:32px;width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 14px 30px rgba(0,0,0,.6));transition:transform .5s}
+.lv2:hover .badge{transform:translateY(-4px) rotate(-4deg) scale(1.04)}
+.lv2.mid .badge{width:120px;height:120px;top:-62px}
+.lv2.peak .badge{width:136px;height:136px;top:-70px;filter:drop-shadow(0 0 32px rgba(254,44,85,.35)) drop-shadow(0 14px 30px rgba(0,0,0,.6))}
+.lv2 .lv{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:6px}
+.lv2 h3{font-family:Unbounded,sans-serif;font-weight:800;font-size:34px;margin:10px 0 4px}
+.lv2.peak h3{background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;color:transparent}
+.lv2 .who{color:var(--mute);margin-bottom:18px}
+.lv2 .plus{font-size:13px;font-weight:700;color:var(--cyan);letter-spacing:.02em;margin-bottom:4px}
+.lv2 ul{list-style:none;margin-bottom:22px}.lv2 li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}
+.lv2 li:before{content:"✦";color:var(--cyan);font-size:11px;margin-right:10px;vertical-align:2px}
+.lv2.peak li:before{color:var(--pink)}
+.lv2 .up{margin-top:auto;background:rgba(255,255,255,.035);border:1px dashed rgba(255,255,255,.12);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--mute)}
+.lv2 .up b{display:block;color:#fff;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
+.lv2 .up.crown{border-style:solid;border-color:rgba(254,44,85,.35);background:linear-gradient(90deg,rgba(37,244,238,.08),rgba(254,44,85,.1))}
+.lv2.peak{border-color:rgba(254,44,85,.45);box-shadow:0 30px 90px rgba(254,44,85,.16)}
+.lv2.peak:after{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%) 0 0/250% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:shine 4.5s linear infinite;pointer-events:none}
+@keyframes shine{from{background-position:150% 0}to{background-position:-150% 0}}
+.dots{display:none}
+.jcta{display:flex;align-items:center;gap:22px;margin-top:40px;flex-wrap:wrap}
+.jcta span{color:var(--mute)}
+@media(max-width:900px){
+.journey{margin-top:76px}
+.jtrack{display:none}
+.levels2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:70px 24px 8px;scrollbar-width:none}
+.levels2::-webkit-scrollbar{display:none}
+.journey{margin-top:6px}
+.lv2{flex:0 0 84%;scroll-snap-align:center}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.dots i{width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,.2);transition:all .3s}
+.dots i.on{width:22px;background:linear-gradient(90deg,var(--cyan),var(--pink))}
+}
 </style>
 </head>
 <body>
 <div class="blob b1"></div><div class="blob b2"></div>
-<header><div class="wrap"><a href="#" class="logo" data-logo aria-label="Famus"></a><div class="hr"><nav class="lang" aria-label="Idioma"><a href="/" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><a href="/en/" hreflang="en" lang="en">EN</a></nav><a class="btn" href="mailto:contato@famuslive.com?subject=Quero%20entrar%20na%20Famus">Quero entrar</a></div></div></header>
+<header><div class="wrap"><a href="#" class="logo" data-logo aria-label="Famus"></a><nav class="menu" aria-label="Seções"><a href="#academy">Academy</a><a href="#jornada">Jornada</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav><div class="hr"><nav class="lang" aria-label="Idioma"><a href="/" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><a href="/en/" hreflang="en" lang="en">EN</a></nav><a class="btn" href="mailto:contato@famuslive.com?subject=Quero%20entrar%20na%20Famus">Quero entrar</a></div></div></header>
 
 <div class="wrap hero">
 <div>
@@ -145,7 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 
 <div class="ticker"><div class="track"><span>Sem taxa</span><span>100% dos diamantes</span><span>Famus Academy</span><span>Noite Famus</span><span>Marcas</span><span>TikTok Shop</span><span>Sai quando quiser</span><span>Sem taxa</span><span>100% dos diamantes</span><span>Famus Academy</span><span>Noite Famus</span><span>Marcas</span><span>TikTok Shop</span><span>Sai quando quiser</span></div></div>
 
-<section><div class="wrap">
+<section id="academy"><div class="wrap">
 <span class="kicker">O que só a Famus tem</span>
 <h2 class="reveal">Não é só agência. É um time inteiro jogando com você.</h2>
 <div class="bento reveal">
@@ -155,15 +204,27 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <div class="tile photo"><img class="bg" src="assets/feat-raiox.jpg" alt="Análise da live com IA"><div class="tx"><h3>Raio-X da live <span class="soon">em breve</span></h3><p>A IA mostra onde o público cresceu, caiu e mais presenteou.</p></div></div>
 </div></div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section id="jornada" style="padding-top:0"><div class="wrap">
 <span class="kicker">Sua jornada</span>
 <h2 class="reveal">Comece Nova. Vire Superestrela.</h2>
-<div class="levels reveal">
-<div class="lvl"><span class="lv">Nível 1</span><h3>Nova</h3><p class="who">Acabou de chegar</p><ul><li>Diagnóstico e plano</li><li>Relatório semanal</li><li>Batalhas da casa e Noite Famus</li><li>Academy e comunidade</li></ul></div>
-<div class="lvl mid"><span class="lv">Nível 2</span><h3>Estrela</h3><p class="who">Rotina firme e crescendo</p><ul><li>Raio-X da live e cortes</li><li>Torneios e batalhas entre agências</li><li>Kit de mídia e publis</li><li>Padrinho de quem chega</li></ul></div>
-<div class="lvl peak"><span class="lv">Nível 3</span><h3>Superestrela</h3><p class="who">Os maiores da casa</p><ul><li>Mentoria individual mensal</li><li>Prioridade nas campanhas de marcas</li><li>Destaque fixo nas redes</li><li>Encontro presencial por nossa conta</li></ul></div>
+<div class="journey reveal">
+<div class="jtrack" aria-hidden="true"><span class="fill"></span></div>
+<div class="levels2">
+<article class="lv2"><img class="badge" src="assets/badge-1.png" alt="Insígnia Nova"><span class="lv">Nível 1</span><h3>Nova</h3><p class="who">Acabou de chegar</p>
+<ul><li>Diagnóstico e plano</li><li>Relatório semanal</li><li>Batalhas da casa e Noite Famus</li><li>Academy e comunidade</li></ul>
+<p class="up"><b>Para virar Estrela</b>3 meses de rotina e crescimento constante.</p></article>
+<article class="lv2 mid"><img class="badge" src="assets/badge-2.png" alt="Insígnia Estrela"><span class="lv">Nível 2 <span class="soon">Em 2027</span></span><h3>Estrela</h3><p class="who">Rotina firme e crescendo</p>
+<p class="plus">Tudo do Nova, e mais:</p>
+<ul><li>Raio-X da live e cortes</li><li>Torneios e batalhas entre agências</li><li>Kit de mídia e publis</li><li>Padrinho de quem chega</li></ul>
+<p class="up"><b>Para virar Superestrela</b>Ser destaque da casa em crescimento e constância.</p></article>
+<article class="lv2 peak"><img class="badge" src="assets/badge-3.png" alt="Insígnia Superestrela"><span class="lv">Nível 3 <span class="soon">Em 2027</span></span><h3>Superestrela</h3><p class="who">Os maiores da casa</p>
+<p class="plus">Tudo do Estrela, e mais:</p>
+<ul><li>Mentoria individual mensal</li><li>Prioridade nas campanhas de marcas</li><li>Destaque fixo nas redes</li><li>Encontro presencial por nossa conta</li></ul>
+<p class="up crown"><b>O topo da Famus</b>Aqui você não é mais promessa. É referência.</p></article>
 </div>
-<p class="note">Os níveis Estrela e Superestrela são liberados ao longo de 2027.</p>
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+<div class="jcta reveal"><a class="btn" href="mailto:contato@famuslive.com?subject=Quero%20entrar%20na%20Famus">Comece como Nova →</a><span>Todo mundo começa aqui. Sem taxa, sem fidelidade.</span></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
@@ -181,7 +242,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <div><b>🕊️</b>Sem fidelidade: 15 dias de aviso</div>
 </div></div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section id="como" style="padding-top:0"><div class="wrap">
 <span class="kicker">Como funciona</span>
 <h2 class="reveal">Quatro passos até a sua melhor live.</h2>
 <div class="steps reveal">
@@ -191,7 +252,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <div class="step"><h3>Ao vivo</h3><p>Time do seu lado, toda semana.</p></div>
 </div></div></section>
 
-<section style="padding-top:0"><div class="wrap">
+<section id="duvidas" style="padding-top:0"><div class="wrap">
 <span class="kicker">Dúvidas</span>
 <h2 class="reveal">Sem letra miúda.</h2>
 <div class="faq reveal">
@@ -206,5 +267,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 <footer><div class="wrap"><span>© 2026 Famus · uma marca XGROWTH, Lda · Porto, Portugal</span><span>contato@famuslive.com · @famuslive</span></div></footer>
 <script src="assets/logo.js"></script>
 <script>const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+<script>
+(()=>{const links=[...document.querySelectorAll('.menu a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=()=>{let cur=null;secs.forEach((sec,i)=>{if(sec&&sec.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))};
+addEventListener('scroll',spy,{passive:true});spy();
+const J=document.querySelector('.journey'),T=document.querySelector('.jtrack'),B=[...document.querySelectorAll('.lv2 .badge')];
+const line=()=>{const r=J.getBoundingClientRect(),a=B[0].getBoundingClientRect(),c=B[2].getBoundingClientRect();const x1=a.left+a.width/2-r.left,x2=c.left+c.width/2-r.left,y=a.top+a.height/2-r.top;T.style.left=x1+'px';T.style.width=(x2-x1)+'px';T.style.top=y+'px'};
+new ResizeObserver(line).observe(J);addEventListener('resize',line);B.forEach(b=>b.addEventListener('load',line));J.addEventListener('transitionend',line);line();
+const L=document.querySelector('.levels2'),D=[...document.querySelectorAll('.dots i')];
+const dot=()=>{const w=L.firstElementChild.getBoundingClientRect().width+14;const i=Math.round(L.scrollLeft/w);D.forEach((d,k)=>d.classList.toggle('on',k===i))};
+L.addEventListener('scroll',dot,{passive:true});dot();})();
+</script>
 </body>
 </html>
